@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "leadwebia"
+dynamic = ["version"]
+description = "Official LeadWebia API client: find local businesses on Google Maps by niche and city, their emails and website audits, CRM status, exports, reports and signed webhooks."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.8"
+authors = [{ name = "LeadWebia" }]
+keywords = ["leadwebia", "lead generation", "google maps leads", "local business", "b2b leads", "email finder", "website audit", "api client", "webhooks"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Office/Business",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://leadwebia.com"
+Documentation = "https://leadwebia.com/docs/api"
+"API reference" = "https://api.leadwebia.com/api/v1/docs"
+"Free tools" = "https://leadwebia.com/tools"
+Source = "https://github.com/leadwebia/leadwebia-sdk"
+Issues = "https://github.com/leadwebia/leadwebia-sdk/issues"
+
+[project.scripts]
+leadwebia = "leadwebia.__main__:main"
+
+[tool.hatch.version]
+path = "src/leadwebia/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/leadwebia"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/leadwebia", "tests", "README.md", "LICENSE"]

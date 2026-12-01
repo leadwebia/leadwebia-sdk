@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.egg-info/
+__pycache__/
+.venv/
+*.tgz
+# API keys for the optional live tests: never commit
+.env
+.env.*

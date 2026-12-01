@@ -1,0 +1,61 @@
+{
+  "name": "leadwebia",
+  "version": "0.2.0",
+  "description": "Official LeadWebia API client: find local businesses on Google Maps by niche and city, their emails and website audits, CRM status, exports, reports and signed webhooks.",
+  "keywords": [
+    "leadwebia",
+    "lead generation",
+    "google maps leads",
+    "local business",
+    "b2b leads",
+    "email finder",
+    "website audit",
+    "api client",
+    "webhooks"
+  ],
+  "homepage": "https://leadwebia.com/docs/api",
+  "bugs": {
+    "url": "https://github.com/leadwebia/leadwebia-sdk/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leadwebia/leadwebia-sdk.git",
+    "directory": "js"
+  },
+  "license": "MIT",
+  "author": "LeadWebia (https://leadwebia.com)",
+  "type": "module",
+  "main": "./dist/cjs/index.cjs",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.cts",
+        "default": "./dist/cjs/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test test/client.test.mjs test/live.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "@types/node": "20.17.6",
+    "typescript": "5.6.3"
+  }
+}
