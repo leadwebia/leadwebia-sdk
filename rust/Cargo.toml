@@ -1,0 +1,24 @@
+[package]
+name = "leadwebia"
+version = "0.2.0"
+edition = "2021"
+description = "Official LeadWebia API client: find local businesses on Google Maps by niche and city, with their emails, phones and website audit; leads, CRM status, exports, reports and signed webhooks."
+license = "MIT"
+authors = ["LeadWebia <https://leadwebia.com>"]
+homepage = "https://leadwebia.com"
+documentation = "https://docs.rs/leadwebia"
+repository = "https://github.com/leadwebia/leadwebia-sdk"
+readme = "README.md"
+keywords = ["lead-generation", "google-maps", "leads", "api-client", "sdk"]
+categories = ["api-bindings", "web-programming::http-client"]
+include = ["src/**/*.rs", "tests/**/*.rs", "examples/**/*.rs", "README.md", "LICENSE", "Cargo.toml"]
+
+[dependencies]
+ureq = "3.5"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+hmac = "0.13"
+sha2 = "0.11"
+
+[package.metadata.docs.rs]
+all-features = true

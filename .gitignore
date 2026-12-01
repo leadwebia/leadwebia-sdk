@@ -7,3 +7,10 @@ __pycache__/
 # API keys for the optional live tests: never commit
 .env
 .env.*
+# Rust
+target/
+rust/Cargo.lock
+# Ruby
+*.gem
+.yardoc/
+ruby/doc/

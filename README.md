@@ -6,10 +6,16 @@ Official client libraries for the [LeadWebia API](https://leadwebia.com/docs/api
 | --- | --- | --- |
 | Python | [`leadwebia`](https://pypi.org/project/leadwebia/) | [`python/`](python/) |
 | Node.js / TypeScript | [`leadwebia`](https://www.npmjs.com/package/leadwebia) | [`js/`](js/) |
+| Rust | [`leadwebia`](https://crates.io/crates/leadwebia) ([docs.rs](https://docs.rs/leadwebia)) | [`rust/`](rust/) |
+| Ruby | [`leadwebia`](https://rubygems.org/gems/leadwebia) | [`ruby/`](ruby/) |
+| Go | [`github.com/leadwebia/leadwebia-sdk/go`](https://pkg.go.dev/github.com/leadwebia/leadwebia-sdk/go) | [`go/`](go/) |
 
 ```bash
 pip install leadwebia
 npm install leadwebia
+cargo add leadwebia
+gem install leadwebia
+go get github.com/leadwebia/leadwebia-sdk/go
 ```
 
 ```python
